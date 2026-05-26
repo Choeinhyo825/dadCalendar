@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="WeekdayHeader">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/weekday_header</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="WeekdayHeaderSunday" parent="WeekdayHeader">
+        <item name="android:textColor">@color/sunday_text</item>
+    </style>
+
+    <style name="WeekdayHeaderSaturday" parent="WeekdayHeader">
+        <item name="android:textColor">@color/saturday_text</item>
+    </style>
+
+    <style name="CalendarDayNumber">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="WidgetDayCell">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/day_text</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="WidgetWeekday">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/weekday_header</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="WidgetWeekdaySunday" parent="WidgetWeekday">
+        <item name="android:textColor">@color/sunday_text</item>
+    </style>
+
+    <style name="WidgetWeekdaySaturday" parent="WidgetWeekday">
+        <item name="android:textColor">@color/saturday_text</item>
+    </style>
+
+    <style name="LegendItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="LegendTextGroup">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="LegendTextGroupWithMark" parent="LegendTextGroup">
+        <item name="android:layout_marginStart">6dp</item>
+    </style>
+
+    <style name="LegendMarkSwatch">
+        <item name="android:layout_width">18dp</item>
+        <item name="android:layout_height">18dp</item>
+    </style>
+
+    <style name="LegendTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/month_title</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="LegendCaption">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/legend_caption</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="Widget.DadCalendar.Button.Filled" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/mark_fill</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.DadCalendar.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/mark_stroke</item>
+        <item name="android:textColor">@color/day_text</item>
+    </style>
+
+    <style name="Widget.DadCalendar.Button.GoToday" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">32dp</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:textColor">@color/weekday_header</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="SettingsSectionTitle">
+        <item name="android:textColor">@color/month_title</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SettingsBodyText">
+        <item name="android:textColor">@color/weekday_header</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="SettingsDateText">
+        <item name="android:textColor">@color/month_title</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="WidgetWeekRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="WidgetWeekRowFill">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="WidgetDayCellFill">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">1dp</item>
+    </style>
+
+    <!-- 위젯 일자: CalendarDayNumber(크기)와 동일, 색만 기본 day_text -->
+    <style name="WidgetDayNumber" parent="CalendarDayNumber">
+        <item name="android:textColor">@color/day_text</item>
+    </style>
+
+</resources>

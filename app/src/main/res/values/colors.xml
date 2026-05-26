@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="screen_background">#F5F5F5</color>
+    <color name="calendar_card">#FFFFFF</color>
+    <color name="month_title">#212121</color>
+    <color name="day_text">#212121</color>
+    <color name="day_text_on_dark">#FFFFFF</color>
+    <color name="adjacent_month_text">#BDBDBD</color>
+    <color name="weekday_header">#616161</color>
+    <color name="today_dot">#C62828</color>
+    <color name="sunday_text">#C62828</color>
+    <color name="saturday_text">#1565C0</color>
+    <color name="sunday_text_on_dark">#FF8A80</color>
+    <color name="saturday_text_on_dark">#82B1FF</color>
+    <color name="mark_fill">#333333</color>
+    <color name="mark_duty_fill">#212121</color>
+    <color name="mark_duty_text">#FFFFFF</color>
+    <color name="mark_stroke">#333333</color>
+    <color name="mark_outlined_inner">#FFFFFF</color>
+    <color name="mark_annual_fill">#EEEEEE</color>
+    <color name="mark_annual_stroke">#757575</color>
+    <color name="today_label">#212121</color>
+    <color name="today_label_on_dark">#FFFFFF</color>
+    <color name="legend_caption">#757575</color>
+    <!-- 런처 아이콘 배경 (set-launcher-icon.ps1 로 전환) -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

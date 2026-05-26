@@ -1,0 +1,15 @@
+*.iml
+.gradle
+local.properties
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+.idea/
+
+# 프로젝트와 무관한 로컬 파일
+hometax_test.html
+index_pp.js
+nts_util.js

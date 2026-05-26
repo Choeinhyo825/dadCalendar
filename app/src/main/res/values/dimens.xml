@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="day_number_slot_height">42dp</dimen>
+    <dimen name="day_number_slot_width">42dp</dimen>
+    <dimen name="day_indicator_height">12dp</dimen>
+    <!-- 달력 셀 오늘 숫자 원 -->
+    <dimen name="today_circle_size">30dp</dimen>
+    <!-- 표시 안내 범례용 (달력과 별도) -->
+    <dimen name="legend_today_circle_size">18dp</dimen>
+    <dimen name="day_mark_size">38dp</dimen>
+    <dimen name="mark_corner_radius">9dp</dimen>
+    <dimen name="mark_stroke_width">2dp</dimen>
+    <dimen name="shift_swatch_size">22dp</dimen>
+</resources>

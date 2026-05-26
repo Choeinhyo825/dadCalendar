@@ -1,0 +1,941 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calendar_card"
+    android:orientation="vertical"
+    android:paddingHorizontal="4dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="3dp">
+
+    <TextView
+        android:id="@+id/widget_month_title"
+        android:text="2026년 5월"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/month_title"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:orientation="horizontal">
+
+        <TextView style="@style/WidgetWeekdaySunday" android:text="일" />
+        <TextView style="@style/WidgetWeekday" android:text="월" />
+        <TextView style="@style/WidgetWeekday" android:text="화" />
+        <TextView style="@style/WidgetWeekday" android:text="수" />
+        <TextView style="@style/WidgetWeekday" android:text="목" />
+        <TextView style="@style/WidgetWeekday" android:text="금" />
+        <TextView style="@style/WidgetWeekdaySaturday" android:text="토" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_days_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="2dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d00" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m00"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c00"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n00"
+                        android:text="26"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d01" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m01"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c01"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n01"
+                        android:text="27"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d02" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m02"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c02"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n02"
+                        android:text="28"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d03" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m03"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c03"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n03"
+                        android:text="29"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d04" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m04"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c04"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n04"
+                        android:text="30"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d05" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m05"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c05"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n05"
+                        android:text="1"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d06" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m06"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c06"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n06"
+                        android:text="2"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d10" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m10"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c10"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n10"
+                        android:text="3"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d11" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m11"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c11"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n11"
+                        android:text="4"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d12" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m12"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c12"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n12"
+                        android:text="5"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d13" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m13"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c13"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n13"
+                        android:text="6"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d14" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m14"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c14"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n14"
+                        android:text="7"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d15" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m15"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c15"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n15"
+                        android:text="8"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d16" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m16"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c16"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n16"
+                        android:text="9"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d20" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m20"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c20"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n20"
+                        android:text="10"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d21" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m21"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c21"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n21"
+                        android:text="11"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d22" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m22"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c22"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n22"
+                        android:text="12"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d23" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m23"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c23"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n23"
+                        android:text="13"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d24" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m24"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c24"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n24"
+                        android:text="14"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d25" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m25"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c25"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n25"
+                        android:text="15"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d26" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m26"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c26"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n26"
+                        android:text="16"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d30" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m30"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c30"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n30"
+                        android:text="17"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d31" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m31"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c31"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n31"
+                        android:text="18"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d32" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m32"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c32"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n32"
+                        android:text="19"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d33" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m33"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c33"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n33"
+                        android:text="20"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d34" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m34"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c34"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n34"
+                        android:text="21"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d35" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m35"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c35"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n35"
+                        android:text="22"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d36" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m36"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c36"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n36"
+                        android:text="23"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d40" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m40"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c40"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n40"
+                        android:text="24"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d41" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m41"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c41"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n41"
+                        android:text="25"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d42" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m42"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c42"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n42"
+                        android:text="26"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d43" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m43"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c43"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n43"
+                        android:text="27"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d44" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m44"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c44"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n44"
+                        android:text="28"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d45" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m45"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c45"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n45"
+                        android:text="29"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d46" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m46"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c46"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n46"
+                        android:text="30"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/WidgetWeekRowFill">
+            <FrameLayout android:id="@+id/w_d50" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m50"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c50"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n50"
+                        android:text="31"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d51" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m51"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c51"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n51"
+                        android:text="1"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d52" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m52"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c52"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n52"
+                        android:text="2"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d53" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m53"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c53"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n53"
+                        android:text="3"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d54" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m54"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c54"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n54"
+                        android:text="4"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d55" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m55"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c55"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n55"
+                        android:text="5"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/w_d56" style="@style/WidgetDayCellFill">
+                <FrameLayout
+                    android:id="@+id/w_m56"
+                    android:layout_width="@dimen/day_mark_size"
+                    android:layout_height="@dimen/day_mark_size"
+                    android:layout_gravity="center">
+                    <FrameLayout
+                        android:id="@+id/w_c56"
+                        android:layout_width="@dimen/today_circle_size"
+                        android:layout_height="@dimen/today_circle_size"
+                        android:layout_gravity="center">
+                    <TextView
+                        android:id="@+id/w_n56"
+                        android:text="6"
+                        style="@style/CalendarDayNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
